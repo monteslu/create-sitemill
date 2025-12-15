@@ -1,0 +1,27 @@
+{
+  "name": "create-sitemill",
+  "version": "0.1.0",
+  "description": "Scaffold a new sitemill project",
+  "main": "index.js",
+  "bin": {
+    "create-sitemill": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "create",
+    "scaffold",
+    "sitemill",
+    "static-site-generator",
+    "ssg",
+    "ejs"
+  ],
+  "author": "monteslu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/monteslu/create-sitemill.git"
+  },
+  "homepage": "https://github.com/monteslu/sitemill#readme"
+}
